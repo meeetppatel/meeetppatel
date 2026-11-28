@@ -22,8 +22,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/nyc-dark.svg?t=1764312660">
-    <img src="assets/nyc-light.svg?t=1764312660" alt="NYC 311 service requests for the latest full day, drawn as dots, refreshed daily" width="850">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/nyc-dark.svg?t=1795852510">
+    <img src="assets/nyc-light.svg?t=1795852510" alt="NYC 311 service requests for the latest full day, drawn as dots, refreshed daily" width="850">
   </picture>
 </p>
 
