@@ -35,14 +35,3 @@
   </picture>
 </p>
 -->
-
-<details>
-<summary><b>bonus:</b> live NYC subway board (refreshed every 30 minutes)</summary>
-<br>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meeetppatel/meeetppatel/output/subway-dark.svg">
-    <img src="https://raw.githubusercontent.com/meeetppatel/meeetppatel/output/subway-light.svg" alt="Live NYC subway service status, shown as a split-flap departure board" width="850">
-  </picture>
-</p>
-</details>
