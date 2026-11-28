@@ -20,12 +20,16 @@
   </picture>
 </p>
 
+<details>
+<summary><b>live pipeline:</b> NYC 311 complaints, analyzed automatically every morning (311 is NYC's non-emergency service line; data from NYC Open Data)</summary>
+<br>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/nyc-dark.svg?t=1795852510">
     <img src="assets/nyc-light.svg?t=1795852510" alt="NYC 311 service requests for the latest full day, drawn as dots, refreshed daily" width="850">
   </picture>
 </p>
+</details>
 
 <!-- AI USAGE PANEL: remove these comment markers after your first scripts/update_tokens.sh run
 <p align="center">
