@@ -1,4 +1,4 @@
-name: subway board + ticker
+name: subway board
 
 on:
   schedule:
@@ -24,14 +24,13 @@ jobs:
       - name: fetch MTA alerts and render board
         run: python scripts/subway.py
 
-      - name: render LED ticker (weather + subway + 311 + links)
-        run: python scripts/ticker.py
+      # LED ticker retired from the README; scripts/ticker.py is kept if you want it back.
 
       # Publish only the two SVGs to an `output` branch as a single commit,
       # so main's history isn't flooded with 48 commits a day.
       - name: publish to output branch
         run: |
-          mkdir /tmp/out && cp assets/subway-*.svg assets/ticker-*.svg /tmp/out/
+          mkdir /tmp/out && cp assets/subway-*.svg /tmp/out/
           cd /tmp/out
           git init -q -b output
           git config user.name "github-actions[bot]"
